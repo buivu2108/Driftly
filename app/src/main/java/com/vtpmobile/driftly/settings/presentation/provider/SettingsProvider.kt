@@ -72,12 +72,6 @@ object SettingsProvider {
                 titleResId = R.string.backup_and_restore,
                 descriptionResId = R.string.des_backup_and_restore,
                 iconVector = Icons.Rounded.SettingsBackupRestore
-            ),
-            nullPreferenceItem(
-                key = SettingsKeys.ABOUT,
-                titleResId = R.string.about,
-                descriptionResId = R.string.des_about,
-                iconResId = R.drawable.ic_info
             )
         )
     )
